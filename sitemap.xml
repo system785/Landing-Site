@@ -1,19 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!--
-  Карта сайта проекта «Создание сайтов для бизнеса»
-  Адрес сайта:  https://landing-site.ru/
-  Репозиторий:  https://github.com/system785/Landing-Site
--->
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://landing-site.ru/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://landing-site.ru/articles.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -43,7 +38,7 @@
   </url>
   <url>
     <loc>https://landing-site.ru/privacy.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
